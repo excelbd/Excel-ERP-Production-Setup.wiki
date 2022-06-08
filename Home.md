@@ -280,16 +280,17 @@ db.server_settings.updateOne({},{
 
 Set the all Webhook which we deleted previously from ERP With Send a `POST` request by RESTER/Postman 
 
-```
-url : https://etlportal.arcapps.org/api/settings/v1/setup_webhooks
+POST `url : https://etlportal.arcapps.org/api/settings/v1/setup_webhooks` Headers
 
 ```
 {
   "Authorization": "Bearer <system manager token>"
 }
+
 ```
 
 This will create Webhooks in ERPNext synchronously. If it fails, delete the created webhooks from ERPNext and make this request again.
+
 
 **Congratulations!!! You're good to go.... Everything completed successfully**
 
