@@ -86,7 +86,7 @@ Add the yaml configuration from [ frappe bench v12 yaml](https://github.com/exce
 * EXCEL_ERPNEXT_VERSION= v12.2.0
 * MARIADB_HOST= frappe-mariadb_mariadb-master
 * SITES variable is list of sites in back tick and separated by comma
-* SITES= `` `erp.excelbd.com` `` **{Note: Don't forgot to add ` ` }**
+* SITES= `` `erp.excelbd.com` `` **{Note: Don't forgot to add `` }**
 
 
 # ERPNext Install
