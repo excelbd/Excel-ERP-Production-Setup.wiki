@@ -1,3 +1,11 @@
+ERPNEXT_VERSION : 13.0.0
+
+FRAPPE_VERSION : 13.0.0
+
+SITES = `dev-erp.arcapps.org`
+
+
+
 ```
 version: "3.7"
 
